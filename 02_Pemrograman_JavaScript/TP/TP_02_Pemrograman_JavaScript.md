@@ -8,6 +8,7 @@ Kamu sudah menulis fungsi mulOfArray. Ujilah dengan input [2, 0, 26, 28, -2], de
 Tersedia di [index.js](./index.js)
 
 **Output**
+
 ![Hasil perbaikan fungsi](output.png)
 Hasil setelah perbaikan fungsi: `1456`
 
