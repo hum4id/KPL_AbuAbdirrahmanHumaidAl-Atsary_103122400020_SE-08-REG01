@@ -1,7 +1,9 @@
+// Editor guided 03 dengan pengubah huruf dan tema.
 const editorElement = document.getElementById("editor-kecil");
 const charCountElement = document.getElementById("hf"); 
 const uppercaseCountElement = document.getElementById("hb");
 const lowercaseCountElement = document.getElementById("hk");
+const btnParagraf = document.getElementById("huruf-paragraf");
 
 function hitungHuruf(event) {
   const text = event.target.value;
@@ -30,7 +32,7 @@ function hitungHuruf(event) {
 editorElement.addEventListener("input", hitungHuruf); 
 
 
-btnParagraph.addEventListener("click", function () {
+btnParagraf.addEventListener("click", function () {
   let text = editorElement.value.toLowerCase(); 
   if (text.length > 0) {
     text = text.charAt(0).toUpperCase() + text.slice(1);

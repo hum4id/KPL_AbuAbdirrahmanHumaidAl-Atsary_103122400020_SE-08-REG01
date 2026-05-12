@@ -1,13 +1,14 @@
-const arr = [2, 0, 26, 28, -2];
+// Perkalian bilangan positif dalam array.
+const angka = [2, 0, 26, 28, -2];
 
-function mulOfArray(arr) {
-  let result = 1;
-  for (let index = 0; index < arr.length; index++) {
-    if (arr[index] > 0) {
-      result = result * arr[index];
+function kaliBilanganPositif(daftar) {
+  return daftar.reduce((hasil, nilai) => {
+    if (nilai > 0) {
+      return hasil * nilai;
     }
-  }
-  return result;
+
+    return hasil;
+  }, 1);
 }
 
-console.log(mulOfArray(arr));
+console.log(kaliBilanganPositif(angka));

@@ -1,10 +1,11 @@
+// Editor TP 03 dengan pengubah huruf dan paragraf.
 const editorElement = document.getElementById("editor-kecil");
 const charCountElement = document.getElementById("hf");
 const uppercaseCountElement = document.getElementById("hb");
 const lowercaseCountElement = document.getElementById("hk");
 const uppercaseButton = document.getElementById("huruf-besar");
 const lowercaseButton = document.getElementById("huruf-kecil");
-const paragraphButton = document.getElementById("huruf-paragraf");
+const btnParagraph = document.getElementById("huruf-paragraf");
 
 editorElement.addEventListener("input", (event) => {
     updateCounts(event.target.value);
@@ -40,7 +41,7 @@ lowercaseButton.addEventListener("click", () => {
     updateCounts(editorElement.value);
 });
 
-paragraphButton.addEventListener("click", () => {
+btnParagraph.addEventListener("click", () => {
     const sentences = editorElement.value.match(/[^.!?]+[.!?]+/g) || [];
     const formatted = sentences.map(s => s.trim()).join('\n\n');
     editorElement.value = formatted || editorElement.value;
